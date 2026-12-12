@@ -1,0 +1,10 @@
+backup/
+.github/
+**/node_modules/
+site/dist/
+site/public/media/
+site/public/data/posts/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
